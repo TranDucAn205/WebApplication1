@@ -1,0 +1,55 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <style>
+        .H1text {
+            color: deepskyblue; 
+        }
+    </style>
+    @*<script>
+        function dangky() {
+            let msv = document.getElementById("msv").value;
+            let ketqua = "Mã SV: " + msv + "\n"
+            alert(ketqua);
+
+
+        }</script>*@
+<script language="Javascript" src="~/Content/JavaScript/ViewPage1.js"></script>  
+</head>
+<body>
+    <div style="text-align:center; margin-top:50px">
+        <h1>
+            PHIẾU THAM GIA CLB TIN HỌC
+            <span class="H1text"> LUBU</span>
+        </h1>
+        <form style="margin: 0 auto; width :400px; text-align:left;">
+            <fieldset style=" width:350px;">
+                <label>Mã Sinh Viên:</label> <input type="text" placeholder="Nhập mã SV" id="msv"  maxlength="10" /><br><br>
+                <label>Họ Và Tên:</label> <input type= "text" placeholder="Nhập Họ Và Tên" id="hoten" maxlength="30" /><br><br>
+                <label>Mã Sinh Viên:</label> <input type="number" placeholder="Nhập Tuổi > 18" id="tuoi" min="0"  max="100"/><br><br>
+                <label>Ngoại Ngữ:</label>
+                <input type="checkbox" name="nn" value="Anh" /> Anh
+                <input type="checkbox" name="nn" value="Pháp"/> Pháp
+                <input type="checkbox" name="nn"  value="Nhật"/> Nhật <br><br>
+                <label>Chuyên Ngành:</label>
+                <select id=" chuyennganh" onchange="genderChanged(this)">
+                    <option value="ht">Hệ Thống</option>
+                    <option value="pm">Phần Mềm</option>
+                    <option value="mmt">Mạng Máy Tính</option>
+                </select>
+                <label> Sở trường:</label>
+                <p>
+                <p style=" text-align:center" ;>
+                    <button type="button" onclick="dangky()">Đăng kí</button>
+                </p>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>
